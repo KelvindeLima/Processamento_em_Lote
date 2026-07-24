@@ -50,7 +50,7 @@ python batch.py
 python3 batch.py
 ```
 
-Depois, informe o caminho do arquivo JSONL quando solicitado.
+Depois, informe o caminho do arquivo JSONL quando solicitado. Neste projeto, o arquivo de teste  `sample_clubes.jsonl` sample_clubes.jsonl está na pasta  `/files`
 
 ### Usando o script de lote no Windows
 
